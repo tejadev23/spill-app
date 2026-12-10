@@ -26,10 +26,15 @@ def _jsonl_read(path):
 
 
 def _jsonl_append(path, rows):
+    """Append rows, skipping exact duplicates already in the file (re-runs must not pile up claims)."""
     path.parent.mkdir(parents=True, exist_ok=True)
+    have = set(path.read_text().splitlines()) if path.exists() else set()
     with path.open("a") as fh:
         for r in rows:
-            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+            line = json.dumps(r, ensure_ascii=False, sort_keys=True)
+            if line not in have:
+                fh.write(line + "\n")
+                have.add(line)
 
 
 def collect(slug: str):
@@ -41,7 +46,7 @@ def collect(slug: str):
         try:
             for doc in fn(film):
                 did = doc_id(doc)
-                if did in seen and name not in ("wikipedia", "tmdb"):
+                if did in seen and name != "tmdb":  # wikipedia URLs carry the revision, so unchanged pages are skipped
                     continue
                 if name == "tmdb" and doc.get("media"):
                     (DATA / "media").mkdir(parents=True, exist_ok=True)

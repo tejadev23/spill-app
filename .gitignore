@@ -4,6 +4,5 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 data/raw/
-data/state/
 data/claims/*.rejected.jsonl
 _to_delete/

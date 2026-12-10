@@ -1,7 +1,7 @@
 name: Refresh film pages
 on:
   schedule:
-    - cron: "*/15 * * * *"   # every 15 minutes
+    - cron: "0 * * * *"   # hourly; use "*/15 * * * *" in release week (public repos have unlimited Actions minutes)
   workflow_dispatch:
 jobs:
   refresh:
