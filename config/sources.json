@@ -1,0 +1,547 @@
+{
+  "_about": "Every place SPILL reads from. The extractor sees the entry for the source it is reading, so it knows how far to trust it and how to label what it says. 'origin' sources produce numbers; 'publisher' sources report other people's numbers. Tier 1 = most trusted.",
+  "kinds": {
+    "official": {
+      "tier": 1,
+      "default_label": "confirmed",
+      "box_office_role": "claimed",
+      "desc": "Studio, distributor, producer, ratings board, cinema chain. True for dates, cast, runtime, certificates. For box office it is a CLAIM, not a fact."
+    },
+    "tracker": {
+      "tier": 2,
+      "default_label": "tracked",
+      "box_office_role": "tracked",
+      "desc": "Independently measures ticket sales or presales. The 'tracked' side of the claim gap."
+    },
+    "research": {
+      "tier": 2,
+      "default_label": "projection",
+      "box_office_role": "projection",
+      "desc": "Industry research firms (NRG, Quorum). Forecasts, usually reported second-hand by trade press."
+    },
+    "trade": {
+      "tier": 3,
+      "default_label": "reported",
+      "box_office_role": "publisher",
+      "desc": "Trade and entertainment press. Original reporting on deals and news; usually re-reports numbers from trackers, studios or research firms."
+    },
+    "forecaster": {
+      "tier": 3,
+      "default_label": "projection",
+      "box_office_role": "projection",
+      "desc": "Independent forecasters and presale analysts. Always a projection."
+    },
+    "aggregator": {
+      "tier": 4,
+      "default_label": "reported",
+      "box_office_role": "publisher",
+      "desc": "Sites that rewrite other outlets. Use only to find the original; never count as an independent origin."
+    },
+    "database": {
+      "tier": 2,
+      "default_label": "confirmed",
+      "box_office_role": "none",
+      "desc": "Structured film databases. Good for cast, crew, dates; can lag on late changes."
+    },
+    "social": {
+      "tier": 5,
+      "default_label": "rumour",
+      "box_office_role": "projection",
+      "desc": "Analysts, insiders and fans on X, Instagram, Reddit. Fast but unverified unless the account is the official studio handle."
+    }
+  },
+  "sources": [
+    {
+      "id": "studio_official",
+      "name": "Studio / distributor (posters, press releases, official handles)",
+      "kind": "official",
+      "markets": [
+        "global",
+        "india",
+        "north_america"
+      ],
+      "access": "manual+social",
+      "fills": [
+        "release.*",
+        "cast",
+        "meta.runtime_min",
+        "box_office (claimed)",
+        "timeline"
+      ],
+      "examples": [
+        "@MarvelStudios",
+        "@DisneyStudiosIN",
+        "@wbpictures",
+        "@WarnerBrosIndia",
+        "@dunemovie"
+      ],
+      "short": "Official (studio)"
+    },
+    {
+      "id": "cbfc",
+      "name": "CBFC (India certification)",
+      "kind": "official",
+      "markets": [
+        "india"
+      ],
+      "access": "scrape:https://www.cbfcindia.gov.in",
+      "fills": [
+        "meta.certificate.india",
+        "meta.runtime_min"
+      ],
+      "short": "CBFC"
+    },
+    {
+      "id": "mpa",
+      "name": "MPA ratings bulletin",
+      "kind": "official",
+      "markets": [
+        "north_america"
+      ],
+      "access": "manual",
+      "fills": [
+        "meta.certificate.us"
+      ],
+      "short": "MPA"
+    },
+    {
+      "id": "ratings_boards",
+      "name": "Other ratings boards (IFCO, BBFC)",
+      "kind": "official",
+      "markets": [
+        "global"
+      ],
+      "access": "manual",
+      "fills": [
+        "meta.runtime_min"
+      ],
+      "short": "Ratings board"
+    },
+    {
+      "id": "imax",
+      "name": "IMAX (official site and releases)",
+      "kind": "official",
+      "markets": [
+        "global"
+      ],
+      "access": "manual",
+      "fills": [
+        "meta.runtime_min",
+        "release.*"
+      ],
+      "short": "IMAX"
+    },
+    {
+      "id": "ticketing_in",
+      "name": "BookMyShow / District listings",
+      "kind": "official",
+      "markets": [
+        "india"
+      ],
+      "access": "manual (no public API; scraping breaks ToS)",
+      "fills": [
+        "meta.runtime_min",
+        "meta.languages_india",
+        "release.india"
+      ],
+      "short": "BookMyShow/District"
+    },
+    {
+      "id": "sacnilk",
+      "name": "Sacnilk",
+      "kind": "tracker",
+      "markets": [
+        "india",
+        "north_america"
+      ],
+      "access": "link+cite only",
+      "fills": [
+        "box_office.*"
+      ],
+      "notes": "Independent ticket-sales tracking; reports with and without blocked seats. Cite and link; don't republish its tables wholesale."
+    },
+    {
+      "id": "filmsdiscourse",
+      "name": "FilmsDiscourse live tracker",
+      "kind": "tracker",
+      "markets": [
+        "india"
+      ],
+      "access": "link+cite only",
+      "fills": [
+        "box_office.advance_booking"
+      ],
+      "short": "FilmsDiscourse"
+    },
+    {
+      "id": "comscore",
+      "name": "Comscore",
+      "kind": "tracker",
+      "markets": [
+        "north_america",
+        "global"
+      ],
+      "access": "via trade press",
+      "fills": [
+        "box_office.*"
+      ]
+    },
+    {
+      "id": "boxofficemojo",
+      "name": "Box Office Mojo",
+      "kind": "tracker",
+      "markets": [
+        "north_america",
+        "global"
+      ],
+      "access": "link+cite only",
+      "fills": [
+        "box_office.*"
+      ]
+    },
+    {
+      "id": "the_numbers",
+      "name": "The Numbers",
+      "kind": "tracker",
+      "markets": [
+        "north_america",
+        "global"
+      ],
+      "access": "link+cite only",
+      "fills": [
+        "box_office.*"
+      ]
+    },
+    {
+      "id": "nrg",
+      "name": "National Research Group (NRG)",
+      "kind": "research",
+      "markets": [
+        "north_america"
+      ],
+      "access": "via trade press",
+      "fills": [
+        "box_office.opening_weekend_forecast"
+      ],
+      "short": "NRG"
+    },
+    {
+      "id": "boxofficepro",
+      "name": "Boxoffice Pro long-range forecast",
+      "kind": "forecaster",
+      "markets": [
+        "north_america"
+      ],
+      "access": "rss:https://www.boxofficepro.com/feed/",
+      "fills": [
+        "box_office.opening_weekend_forecast"
+      ],
+      "short": "Boxoffice Pro"
+    },
+    {
+      "id": "boxofficetheory",
+      "name": "Box Office Theory",
+      "kind": "forecaster",
+      "markets": [
+        "north_america"
+      ],
+      "access": "via press/forums",
+      "fills": [
+        "box_office.opening_weekend_forecast"
+      ],
+      "short": "Box Office Theory"
+    },
+    {
+      "id": "empirecity",
+      "name": "EmpireCity Box Office",
+      "kind": "forecaster",
+      "markets": [
+        "north_america"
+      ],
+      "access": "social",
+      "fills": [
+        "box_office.presales",
+        "box_office.opening_weekend_forecast"
+      ],
+      "short": "EmpireCity"
+    },
+    {
+      "id": "deadline",
+      "name": "Deadline",
+      "kind": "trade",
+      "markets": [
+        "north_america",
+        "global"
+      ],
+      "access": "rss:https://deadline.com/feed/",
+      "fills": [
+        "news",
+        "box_office (re-reported)"
+      ]
+    },
+    {
+      "id": "variety",
+      "name": "Variety",
+      "kind": "trade",
+      "markets": [
+        "global"
+      ],
+      "access": "rss:https://variety.com/feed/",
+      "fills": [
+        "news",
+        "box_office (re-reported)"
+      ]
+    },
+    {
+      "id": "thr",
+      "name": "The Hollywood Reporter",
+      "kind": "trade",
+      "markets": [
+        "global"
+      ],
+      "access": "rss:https://www.hollywoodreporter.com/feed/",
+      "fills": [
+        "news"
+      ],
+      "short": "THR"
+    },
+    {
+      "id": "bollywoodhungama",
+      "name": "Bollywood Hungama",
+      "kind": "trade",
+      "markets": [
+        "india"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news",
+        "box_office (re-reported)"
+      ]
+    },
+    {
+      "id": "pinkvilla",
+      "name": "Pinkvilla",
+      "kind": "trade",
+      "markets": [
+        "india"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news",
+        "box_office"
+      ]
+    },
+    {
+      "id": "businesstoday",
+      "name": "Business Today",
+      "kind": "trade",
+      "markets": [
+        "india"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news",
+        "box_office (re-reported)"
+      ]
+    },
+    {
+      "id": "toi",
+      "name": "Times of India",
+      "kind": "trade",
+      "markets": [
+        "india"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news",
+        "box_office (re-reported)"
+      ]
+    },
+    {
+      "id": "theweek",
+      "name": "The Week",
+      "kind": "trade",
+      "markets": [
+        "india"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news"
+      ]
+    },
+    {
+      "id": "slashfilm",
+      "name": "/Film",
+      "kind": "trade",
+      "markets": [
+        "global"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news"
+      ]
+    },
+    {
+      "id": "screenrant",
+      "name": "Screen Rant",
+      "kind": "aggregator",
+      "markets": [
+        "global"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news (find original)"
+      ]
+    },
+    {
+      "id": "comicbookmovie",
+      "name": "ComicBookMovie",
+      "kind": "aggregator",
+      "markets": [
+        "global"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news (find original)"
+      ]
+    },
+    {
+      "id": "rottentomatoes",
+      "name": "Rotten Tomatoes",
+      "kind": "database",
+      "markets": [
+        "global"
+      ],
+      "access": "manual/link",
+      "fills": [
+        "reviews.rotten_tomatoes"
+      ],
+      "short": "Rotten Tomatoes"
+    },
+    {
+      "id": "wikipedia",
+      "name": "Wikipedia",
+      "kind": "database",
+      "markets": [
+        "global"
+      ],
+      "access": "api:https://en.wikipedia.org/w/api.php",
+      "fills": [
+        "cast",
+        "meta.*",
+        "release.us",
+        "timeline"
+      ]
+    },
+    {
+      "id": "tmdb",
+      "name": "TMDB",
+      "kind": "database",
+      "markets": [
+        "global"
+      ],
+      "access": "api:https://api.themoviedb.org/3 (non-commercial; get a commercial licence before launch)",
+      "fills": [
+        "cast",
+        "meta.*",
+        "release.*",
+        "trailers"
+      ]
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube Data API",
+      "kind": "database",
+      "markets": [
+        "global"
+      ],
+      "access": "api:https://www.googleapis.com/youtube/v3/videos?part=statistics",
+      "fills": [
+        "buzz.trailer_views"
+      ],
+      "short": "YouTube"
+    },
+    {
+      "id": "x_analysts",
+      "name": "Trade analysts on X",
+      "kind": "social",
+      "markets": [
+        "india",
+        "north_america"
+      ],
+      "access": "x_api (pay-per-use) or manual inbox",
+      "fills": [
+        "box_office (claimed/projection)",
+        "news (rumour)"
+      ],
+      "notes": "Fastest source. Label rumour unless they cite a tracker; then set origin to that tracker.",
+      "short": "Analysts on X"
+    },
+    {
+      "id": "insiders",
+      "name": "Insiders and leakers",
+      "kind": "social",
+      "markets": [
+        "global"
+      ],
+      "access": "manual inbox",
+      "fills": [
+        "news (rumour)"
+      ],
+      "short": "Insiders"
+    },
+    {
+      "id": "web_other",
+      "name": "Other website (unmapped domain)",
+      "kind": "aggregator",
+      "markets": [
+        "global"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news (find original)"
+      ],
+      "notes": "Fallback for domains not in domain_map. Never an origin.",
+      "short": "Other site"
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram (producer posters)",
+      "kind": "social",
+      "markets": [
+        "india"
+      ],
+      "access": "manual inbox (screenshots; Meta hashtag API isn't licensed for this)",
+      "fills": [
+        "box_office (claimed)"
+      ],
+      "notes": "A poster from the official production handle is kind=official (a claim).",
+      "short": "Instagram"
+    }
+  ],
+  "domain_map": {
+    "deadline.com": "deadline",
+    "variety.com": "variety",
+    "hollywoodreporter.com": "thr",
+    "bollywoodhungama.com": "bollywoodhungama",
+    "pinkvilla.com": "pinkvilla",
+    "businesstoday.in": "businesstoday",
+    "timesofindia.indiatimes.com": "toi",
+    "theweek.in": "theweek",
+    "slashfilm.com": "slashfilm",
+    "screenrant.com": "screenrant",
+    "comicbookmovie.com": "comicbookmovie",
+    "sacnilk.com": "sacnilk",
+    "boxofficepro.com": "boxofficepro",
+    "boxofficemojo.com": "boxofficemojo",
+    "the-numbers.com": "the_numbers",
+    "rottentomatoes.com": "rottentomatoes",
+    "wikipedia.org": "wikipedia",
+    "themoviedb.org": "tmdb",
+    "filmsdiscourse.com": "filmsdiscourse",
+    "imax.com": "imax"
+  },
+  "unknown_domain_policy": "Treat as kind=aggregator (tier 4). Keep the claim only if it names an origin we know; set origin to that source.",
+  "blocklist_note": "Add domains here that publish AI-rewritten or made-up numbers. They never count as an origin.",
+  "blocklist": []
+}

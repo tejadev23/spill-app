@@ -1,0 +1,78 @@
+{
+  "_about": "Films on the board. Add a film = add an entry. search_terms feed Google News RSS; wiki_title feeds Wikipedia; tmdb_id is filled on first TMDB run. theme drives the page look (web/themes.js draws the effect). backdrop_url: optional image you have rights to; otherwise the TMDB backdrop is used when TMDB_API_KEY is set.",
+  "films": [
+    {
+      "slug": "avengers-doomsday",
+      "title": "Avengers: Doomsday",
+      "wiki_title": "Avengers:_Doomsday",
+      "tmdb_id": null,
+      "search_terms": [
+        "\"Avengers: Doomsday\" box office",
+        "\"Avengers: Doomsday\" advance booking",
+        "\"Avengers Doomsday\" news"
+      ],
+      "official_handles": [
+        "@MarvelStudios",
+        "@DisneyStudiosIN"
+      ],
+      "markets": [
+        "north_america",
+        "india"
+      ],
+      "breakeven_note": null,
+      "short": "Doomsday",
+      "theme": {
+        "effect": "arcane",
+        "display_font": "Cinzel",
+        "display_weight": "700",
+        "bg": "#030805",
+        "card": "rgba(8,22,14,0.72)",
+        "line": "#1F3B2A",
+        "ink": "#EAFFF2",
+        "mute": "#9DC4AB",
+        "accent": "#3DFF8F",
+        "accent_ink": "#03140A",
+        "accent2": "#D9B44A",
+        "glow": "rgba(61,255,143,0.55)"
+      },
+      "backdrop_url": null
+    },
+    {
+      "slug": "dune-part-three",
+      "title": "Dune: Part Three",
+      "wiki_title": "Dune:_Part_Three",
+      "tmdb_id": null,
+      "search_terms": [
+        "\"Dune: Part Three\" box office",
+        "\"Dune Part Three\" advance booking",
+        "\"Dune: Part Three\" news"
+      ],
+      "official_handles": [
+        "@dunemovie",
+        "@wbpictures",
+        "@WarnerBrosIndia"
+      ],
+      "markets": [
+        "north_america",
+        "india"
+      ],
+      "breakeven_note": null,
+      "short": "Dune",
+      "theme": {
+        "effect": "sandstorm",
+        "display_font": "Syncopate",
+        "display_weight": "700",
+        "bg": "#170D06",
+        "card": "rgba(42,25,12,0.68)",
+        "line": "#4D3420",
+        "ink": "#FFF2DE",
+        "mute": "#D8BC94",
+        "accent": "#F4B860",
+        "accent_ink": "#231307",
+        "accent2": "#FF7A45",
+        "glow": "rgba(244,184,96,0.45)"
+      },
+      "backdrop_url": null
+    }
+  ]
+}

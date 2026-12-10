@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "spill/claim",
+  "title": "Claim",
+  "description": "One fact or number pulled from one source. The extractor (Claude) outputs a list of these; code merges them into the film page.",
+  "type": "object",
+  "required": ["film", "field", "origin_source", "publisher_source", "label", "as_of", "evidence"],
+  "additionalProperties": false,
+  "properties": {
+    "film": {"type": "string", "description": "Film slug from films.json"},
+    "field": {
+      "type": "string",
+      "enum": [
+        "meta.runtime_min", "meta.certificate_india", "meta.certificate_us", "meta.genres",
+        "meta.languages_india", "meta.directors", "meta.writers", "meta.studio",
+        "release.us", "release.india", "release.india_previews", "release.ott",
+        "cast", "box_office", "review_score", "news", "event"
+      ]
+    },
+    "value": {
+      "description": "For meta.* and release.* only. Dates as YYYY-MM-DD, runtime as integer minutes, lists as arrays of strings.",
+      "type": ["string", "number", "array"]
+    },
+    "cast": {
+      "type": "array",
+      "items": {"type": "object", "required": ["name"], "additionalProperties": false,
+        "properties": {"name": {"type": "string"}, "role": {"type": "string"}, "billing": {"type": "integer"}}}
+    },
+    "box_office": {
+      "type": "object",
+      "required": ["metric", "market", "period", "role", "currency", "low"],
+      "additionalProperties": false,
+      "properties": {
+        "metric": {"type": "string", "enum": ["opening_weekend_forecast", "presales", "advance_booking", "day_collection", "weekend_collection", "total_collection", "tickets_sold"]},
+        "market": {"type": "string", "enum": ["north_america", "india", "worldwide", "international"]},
+        "period": {"type": "string", "description": "opening_weekend | opening_day | day:YYYY-MM-DD | week:N | total | to_date"},
+        "role": {"type": "string", "enum": ["claimed", "tracked", "projection"], "description": "claimed = studio/producer says so; tracked = independent measurement; projection = forecast"},
+        "basis": {"type": "string", "enum": ["gross", "net", "unknown"]},
+        "blocked_seats": {"type": "string", "enum": ["included", "excluded", "unknown", "n/a"]},
+        "currency": {"type": "string", "enum": ["USD", "INR", "none"]},
+        "low": {"type": "number", "description": "In millions for USD, crores for INR, raw count for tickets"},
+        "high": {"type": ["number", "null"], "description": "Upper end when the source gives a range, else null"},
+        "is_floor": {"type": "boolean", "description": "true for '$270M+' style figures"}
+      }
+    },
+    "review": {
+      "type": "object",
+      "required": ["site", "score"],
+      "additionalProperties": false,
+      "properties": {
+        "site": {"type": "string", "enum": ["rotten_tomatoes", "metacritic", "imdb", "cinemascore", "other"]},
+        "kind": {"type": "string", "enum": ["critics", "audience"]},
+        "score": {"type": "number"},
+        "count": {"type": ["integer", "null"]}
+      }
+    },
+    "news": {
+      "type": "object",
+      "required": ["headline", "category"],
+      "additionalProperties": false,
+      "properties": {
+        "headline": {"type": "string", "maxLength": 140, "description": "One sentence in SPILL's own words. Never copy the source's sentence."},
+        "category": {"type": "string", "enum": ["box_office", "deal", "release", "reviews", "production", "cast", "controversy", "marketing", "other"]}
+      }
+    },
+    "event": {
+      "type": "object",
+      "required": ["type", "date"],
+      "additionalProperties": false,
+      "properties": {
+        "type": {"type": "string", "enum": ["announced", "shoot_start", "shoot_wrap", "teaser", "trailer", "bookings_open", "premiere", "review_embargo", "previews", "release", "ott"]},
+        "date": {"type": "string", "description": "YYYY-MM-DD or YYYY-MM"},
+        "note": {"type": "string", "maxLength": 80}
+      }
+    },
+    "origin_source": {"type": "string", "description": "sources.json id of who produced the fact or number (e.g. nrg when Deadline reports NRG tracking). Use 'unknown' if unnamed."},
+    "publisher_source": {"type": "string", "description": "sources.json id of where we read it"},
+    "url": {"type": "string"},
+    "label": {"type": "string", "enum": ["confirmed", "reported", "rumour"], "description": "confirmed = official or on record; reported = credible outlet, not official; rumour = unverified"},
+    "as_of": {"type": "string", "description": "YYYY-MM-DD the claim was true as of (article date if not stated)"},
+    "evidence": {"type": "string", "maxLength": 200, "description": "Where in the text this came from, paraphrased, for audit. Internal only."},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1}
+  }
+}

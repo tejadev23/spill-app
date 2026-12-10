@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "spill/film",
+  "title": "Film page",
+  "description": "Everything one film card shows. Built by merge.py from claims; every value keeps its sources.",
+  "type": "object",
+  "required": ["slug", "title", "updated_at", "status", "meta", "release", "cast", "box_office", "reviews", "feed", "timeline", "verdict"],
+  "$defs": {
+    "fact": {
+      "type": "object",
+      "required": ["value", "sources"],
+      "properties": {
+        "value": {},
+        "sources": {"type": "array", "items": {"type": "string"}},
+        "label": {"type": "string", "enum": ["confirmed", "reported", "rumour"]},
+        "as_of": {"type": "string"},
+        "conflicts": {"type": "array", "items": {"type": "object", "required": ["value", "sources"], "properties": {"value": {}, "sources": {"type": "array"}}}}
+      }
+    },
+    "point": {
+      "type": "object",
+      "required": ["origin", "low", "as_of"],
+      "properties": {
+        "origin": {"type": "string"}, "origin_name": {"type": "string"}, "publisher": {"type": "string"},
+        "low": {"type": "number"}, "high": {"type": ["number", "null"]}, "is_floor": {"type": "boolean"},
+        "as_of": {"type": "string"}, "url": {"type": "string"}, "tier": {"type": "integer"}
+      }
+    },
+    "metric": {
+      "type": "object",
+      "required": ["key", "metric", "market", "period", "role", "currency", "points", "spill_value", "range"],
+      "properties": {
+        "key": {"type": "string"}, "metric": {"type": "string"}, "market": {"type": "string"},
+        "period": {"type": "string"}, "role": {"type": "string"}, "basis": {"type": "string"},
+        "blocked_seats": {"type": "string"}, "currency": {"type": "string"}, "unit": {"type": "string"},
+        "points": {"type": "array", "items": {"$ref": "#/$defs/point"}},
+        "spill_value": {"type": "number"},
+        "range": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2},
+        "spread_pct": {"type": "number"}
+      }
+    }
+  },
+  "properties": {
+    "slug": {"type": "string"},
+    "title": {"type": "string"},
+    "updated_at": {"type": "string"},
+    "status": {
+      "type": "object", "required": ["phase", "label"],
+      "properties": {"phase": {"enum": ["announced", "pre_release", "in_theatres", "streaming"]}, "label": {"type": "string"}, "days_to_release": {"type": ["integer", "null"]}, "day_number": {"type": ["integer", "null"]}}
+    },
+    "meta": {"type": "object", "additionalProperties": {"$ref": "#/$defs/fact"}},
+    "release": {"type": "object", "additionalProperties": {"$ref": "#/$defs/fact"}},
+    "cast": {"type": "array", "items": {"type": "object", "required": ["name"], "properties": {"name": {"type": "string"}, "role": {"type": "string"}}}},
+    "box_office": {
+      "type": "object", "required": ["metrics"],
+      "properties": {
+        "metrics": {"type": "array", "items": {"$ref": "#/$defs/metric"}},
+        "claim_gap": {"type": ["object", "null"]},
+        "daywise": {"type": ["object", "null"]}
+      }
+    },
+    "reviews": {"type": "array"},
+    "feed": {
+      "type": "array",
+      "items": {"type": "object", "required": ["label", "headline", "source", "as_of"],
+        "properties": {"label": {"enum": ["confirmed", "reported", "rumour"]}, "headline": {"type": "string"}, "category": {"type": "string"}, "source": {"type": "string"}, "source_name": {"type": "string"}, "url": {"type": "string"}, "as_of": {"type": "string"}}}
+    },
+    "timeline": {
+      "type": "array",
+      "items": {"type": "object", "required": ["type", "label", "date", "state"],
+        "properties": {"type": {"type": "string"}, "label": {"type": "string"}, "date": {"type": "string"}, "state": {"enum": ["done", "current", "upcoming"]}, "note": {"type": "string"}, "confidence": {"type": "string"}}}
+    },
+    "verdict": {"type": "object", "required": ["headline", "line"], "properties": {"headline": {"type": "string"}, "line": {"type": "string"}, "generated_by": {"type": "string"}}},
+    "sources_used": {"type": "array", "items": {"type": "string"}}
+  }
+}

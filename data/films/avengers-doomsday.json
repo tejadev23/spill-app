@@ -1,0 +1,521 @@
+{
+  "slug": "avengers-doomsday",
+  "title": "Avengers: Doomsday",
+  "updated_at": "2026-12-10",
+  "status": {
+    "phase": "pre_release",
+    "label": "Releasing in 7 days",
+    "days_to_release": 7,
+    "day_number": null
+  },
+  "meta": {
+    "directors": {
+      "value": [
+        "Anthony Russo",
+        "Joe Russo"
+      ],
+      "sources": [
+        "wikipedia"
+      ],
+      "label": "confirmed",
+      "as_of": "2026-12-07"
+    },
+    "writers": {
+      "value": [
+        "Michael Waldron",
+        "Stephen McFeely",
+        "Chris McKenna",
+        "Erik Sommers"
+      ],
+      "sources": [
+        "wikipedia"
+      ],
+      "label": "confirmed",
+      "as_of": "2026-12-07"
+    },
+    "studio": {
+      "value": "Walt Disney Studios Motion Pictures",
+      "sources": [
+        "wikipedia"
+      ],
+      "label": "confirmed",
+      "as_of": "2026-12-07"
+    },
+    "runtime_min": {
+      "value": 165,
+      "sources": [
+        "wikipedia"
+      ],
+      "label": "reported",
+      "as_of": "2026-12-07",
+      "conflicts": [
+        {
+          "value": 170,
+          "sources": [
+            "insiders"
+          ],
+          "label": "rumour",
+          "as_of": "2026-10-25"
+        }
+      ]
+    },
+    "certificate_india": {
+      "value": "U/A 13+",
+      "sources": [
+        "cbfc"
+      ],
+      "label": "reported",
+      "as_of": "2026-12-08"
+    }
+  },
+  "release": {
+    "us": {
+      "value": "2026-12-18",
+      "sources": [
+        "wikipedia"
+      ],
+      "label": "confirmed",
+      "as_of": "2026-12-07"
+    },
+    "india": {
+      "value": "2026-12-17",
+      "sources": [
+        "businesstoday"
+      ],
+      "label": "reported",
+      "as_of": "2026-12-10"
+    }
+  },
+  "cast": [
+    {
+      "name": "Robert Downey Jr.",
+      "role": "Doctor Doom"
+    },
+    {
+      "name": "Chris Evans",
+      "role": "Steve Rogers"
+    },
+    {
+      "name": "Chris Hemsworth",
+      "role": "Thor"
+    },
+    {
+      "name": "Pedro Pascal",
+      "role": "Reed Richards"
+    },
+    {
+      "name": "Paul Rudd",
+      "role": "Ant-Man"
+    },
+    {
+      "name": "Anthony Mackie",
+      "role": "Captain America"
+    },
+    {
+      "name": "Florence Pugh",
+      "role": "Yelena Belova"
+    },
+    {
+      "name": "Vanessa Kirby",
+      "role": "Invisible Woman"
+    },
+    {
+      "name": "Ebon Moss-Bachrach",
+      "role": "The Thing"
+    },
+    {
+      "name": "Wyatt Russell",
+      "role": "U.S. Agent"
+    },
+    {
+      "name": "Channing Tatum",
+      "role": "Gambit"
+    },
+    {
+      "name": "Simu Liu",
+      "role": "Shang-Chi"
+    }
+  ],
+  "box_office": {
+    "metrics": [
+      {
+        "key": "advance_booking|india|day:2026-12-17|tracked|gross|unknown",
+        "metric": "advance_booking",
+        "market": "india",
+        "period": "day:2026-12-17",
+        "role": "tracked",
+        "basis": "gross",
+        "blocked_seats": "unknown",
+        "currency": "INR",
+        "unit": "crore",
+        "points": [
+          {
+            "origin": "businesstoday",
+            "origin_name": "Business Today",
+            "publisher": "businesstoday",
+            "low": 57.29,
+            "high": null,
+            "is_floor": false,
+            "as_of": "2026-12-08",
+            "url": "https://www.businesstoday.in/trending/box-office/story/avengers-doomsday-advance-booking-marvel-films-ticket-sales-cross-rs135-crore-in-india-english-version-leads-advances-571783-2026-12-08",
+            "tier": 3,
+            "label": "reported"
+          }
+        ],
+        "spill_value": 57.29,
+        "range": [
+          57.29,
+          57.29
+        ],
+        "spread_pct": 0.0,
+        "as_of": "2026-12-08"
+      },
+      {
+        "key": "advance_booking|india|day:2026-12-20|tracked|gross|unknown",
+        "metric": "advance_booking",
+        "market": "india",
+        "period": "day:2026-12-20",
+        "role": "tracked",
+        "basis": "gross",
+        "blocked_seats": "unknown",
+        "currency": "INR",
+        "unit": "crore",
+        "points": [
+          {
+            "origin": "businesstoday",
+            "origin_name": "Business Today",
+            "publisher": "businesstoday",
+            "low": 22.63,
+            "high": null,
+            "is_floor": false,
+            "as_of": "2026-12-08",
+            "url": "https://www.businesstoday.in/trending/box-office/story/avengers-doomsday-advance-booking-marvel-films-ticket-sales-cross-rs135-crore-in-india-english-version-leads-advances-571783-2026-12-08",
+            "tier": 3,
+            "label": "reported"
+          }
+        ],
+        "spill_value": 22.63,
+        "range": [
+          22.63,
+          22.63
+        ],
+        "spread_pct": 0.0,
+        "as_of": "2026-12-08"
+      },
+      {
+        "key": "advance_booking|india|opening_weekend|tracked|gross|included",
+        "metric": "advance_booking",
+        "market": "india",
+        "period": "opening_weekend",
+        "role": "tracked",
+        "basis": "gross",
+        "blocked_seats": "included",
+        "currency": "INR",
+        "unit": "crore",
+        "points": [
+          {
+            "origin": "sacnilk",
+            "origin_name": "Sacnilk",
+            "publisher": "businesstoday",
+            "low": 154.91,
+            "high": null,
+            "is_floor": false,
+            "as_of": "2026-12-10",
+            "url": "https://www.businesstoday.in/trending/box-office/story/avengers-doomsday-advance-booking-robert-downey-jrs-starrer-eyes-historic-opening-in-india-film-crosses-rs150-crore-572394-2026-12-10",
+            "tier": 2,
+            "label": "reported"
+          }
+        ],
+        "spill_value": 154.91,
+        "range": [
+          154.91,
+          154.91
+        ],
+        "spread_pct": 0.0,
+        "as_of": "2026-12-10"
+      },
+      {
+        "key": "advance_booking|india|opening_weekend|tracked|gross|excluded",
+        "metric": "advance_booking",
+        "market": "india",
+        "period": "opening_weekend",
+        "role": "tracked",
+        "basis": "gross",
+        "blocked_seats": "excluded",
+        "currency": "INR",
+        "unit": "crore",
+        "points": [
+          {
+            "origin": "sacnilk",
+            "origin_name": "Sacnilk",
+            "publisher": "businesstoday",
+            "low": 136.94,
+            "high": null,
+            "is_floor": false,
+            "as_of": "2026-12-10",
+            "url": "https://www.businesstoday.in/trending/box-office/story/avengers-doomsday-advance-booking-robert-downey-jrs-starrer-eyes-historic-opening-in-india-film-crosses-rs150-crore-572394-2026-12-10",
+            "tier": 2,
+            "label": "reported"
+          }
+        ],
+        "spill_value": 136.94,
+        "range": [
+          136.94,
+          136.94
+        ],
+        "spread_pct": 0.0,
+        "as_of": "2026-12-10"
+      },
+      {
+        "key": "opening_weekend_forecast|north_america|opening_weekend|projection|gross|n/a",
+        "metric": "opening_weekend_forecast",
+        "market": "north_america",
+        "period": "opening_weekend",
+        "role": "projection",
+        "basis": "gross",
+        "blocked_seats": "n/a",
+        "currency": "USD",
+        "unit": "million",
+        "points": [
+          {
+            "origin": "nrg",
+            "origin_name": "NRG",
+            "publisher": "screenrant",
+            "low": 275,
+            "high": null,
+            "is_floor": true,
+            "as_of": "2026-12-04",
+            "url": "https://screenrant.com/avengers-doomsday-box-office-opening-weekend-projections-update/",
+            "tier": 2,
+            "label": "reported"
+          },
+          {
+            "origin": "empirecity",
+            "origin_name": "EmpireCity",
+            "publisher": "web_other",
+            "low": 400,
+            "high": 425,
+            "is_floor": false,
+            "as_of": "2026-12-07",
+            "url": "https://www.murphysmultiverse.com/avengers-doomsday-presales-400-425-million-opening-weekend-capacity-obstacle/",
+            "tier": 3,
+            "label": "rumour"
+          },
+          {
+            "origin": "deadline",
+            "origin_name": "Deadline",
+            "publisher": "screenrant",
+            "low": 300,
+            "high": null,
+            "is_floor": true,
+            "as_of": "2026-12-04",
+            "url": "https://screenrant.com/avengers-doomsday-box-office-opening-weekend-projections-update/",
+            "tier": 3,
+            "label": "reported"
+          },
+          {
+            "origin": "boxofficepro",
+            "origin_name": "Boxoffice Pro",
+            "publisher": "web_other",
+            "low": 370,
+            "high": 400,
+            "is_floor": false,
+            "as_of": "2026-11-28",
+            "url": "https://comicbookco.com/movies/movie-news/avengers-doomsday-box-office-tracking-400-million/",
+            "tier": 3,
+            "label": "reported"
+          },
+          {
+            "origin": "boxofficetheory",
+            "origin_name": "Box Office Theory",
+            "publisher": "web_other",
+            "low": 375,
+            "high": 424,
+            "is_floor": false,
+            "as_of": "2026-11-20",
+            "url": "https://culture.org/art-and-culture/film-and-tv/avengers-doomsday-box-office-tracking-opening-weekend/",
+            "tier": 3,
+            "label": "reported"
+          }
+        ],
+        "spill_value": 385.0,
+        "range": [
+          275,
+          425
+        ],
+        "spread_pct": 39.0,
+        "as_of": "2026-12-07"
+      },
+      {
+        "key": "presales|north_america|to_date|tracked|gross|n/a",
+        "metric": "presales",
+        "market": "north_america",
+        "period": "to_date",
+        "role": "tracked",
+        "basis": "gross",
+        "blocked_seats": "n/a",
+        "currency": "USD",
+        "unit": "million",
+        "points": [
+          {
+            "origin": "deadline",
+            "origin_name": "Deadline",
+            "publisher": "web_other",
+            "low": 100,
+            "high": null,
+            "is_floor": true,
+            "as_of": "2026-11-29",
+            "url": "https://themainstreetmouse.com/2026/11/30/avengers-doomsday-presales-100-million-opening-weekend-tracking/",
+            "tier": 3,
+            "label": "reported"
+          }
+        ],
+        "spill_value": 100,
+        "range": [
+          100,
+          100
+        ],
+        "spread_pct": 0.0,
+        "as_of": "2026-11-29"
+      }
+    ],
+    "claim_gap": null,
+    "daywise": null
+  },
+  "reviews": [],
+  "feed": [
+    {
+      "label": "reported",
+      "headline": "India advance sales smash ₹150 crore with a week still to go",
+      "category": "box_office",
+      "source": "sacnilk",
+      "source_name": "Sacnilk, via Business Today",
+      "url": "https://www.businesstoday.in/trending/box-office/story/avengers-doomsday-advance-booking-robert-downey-jrs-starrer-eyes-historic-opening-in-india-film-crosses-rs150-crore-572394-2026-12-10",
+      "as_of": "2026-12-10"
+    },
+    {
+      "label": "reported",
+      "headline": "Clears Indian censors with a U/A 13+ and zero cuts, per reports",
+      "category": "release",
+      "source": "cbfc",
+      "source_name": "CBFC, via Business Today",
+      "url": "https://www.businesstoday.in/trending/box-office/story/avengers-doomsday-advance-booking-marvel-films-ticket-sales-cross-rs135-crore-in-india-english-version-leads-advances-571783-2026-12-08",
+      "as_of": "2026-12-08"
+    },
+    {
+      "label": "reported",
+      "headline": "Shut out of IMAX by Dune, Marvel is betting on Infinity Vision screens instead",
+      "category": "release",
+      "source": "sacnilk",
+      "source_name": "Sacnilk",
+      "url": "https://www.sacnilk.com/news/avengers-doomsday-reportedly-receives-ua-13-certificate-without-cuts-runtime-nearly-30-minutes-shorter-than-endgame",
+      "as_of": "2026-12-08"
+    },
+    {
+      "label": "reported",
+      "headline": "US opening forecasts jump $30M in a week; every Deadline source now says $300M+",
+      "category": "box_office",
+      "source": "deadline",
+      "source_name": "Deadline, via Screen Rant",
+      "url": "https://screenrant.com/avengers-doomsday-box-office-opening-weekend-projections-update/",
+      "as_of": "2026-12-04"
+    },
+    {
+      "label": "rumour",
+      "headline": "Critics' reviews reportedly unlock Dec 15, hours before the first fan shows",
+      "category": "reviews",
+      "source": "insiders",
+      "source_name": "Insiders, via ComicBookMovie",
+      "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsdays-review-embargo-has-been-revealed-heres-when-the-first-reviews-will-drop-a231219",
+      "as_of": "2026-11-26"
+    },
+    {
+      "label": "rumour",
+      "headline": "Test-screening whispers: Downey's Doom rivals Thanos, runtime near 2h50m",
+      "category": "production",
+      "source": "insiders",
+      "source_name": "Insiders, via ComicBookMovie",
+      "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-test-screening-reactions-praise-doctor-doom-as-one-of-the-mcus-best-villains-a230632",
+      "as_of": "2026-10-25"
+    }
+  ],
+  "timeline": [
+    {
+      "type": "teaser",
+      "label": "Teaser",
+      "date": "2025-12",
+      "state": "done",
+      "note": "Four teasers in theatres",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "trailer",
+      "label": "Trailer",
+      "date": "2026-07",
+      "state": "done",
+      "note": "First full trailer online",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "bookings_open",
+      "label": "Bookings open",
+      "date": "2026-11-20",
+      "state": "current",
+      "note": "India advance booking",
+      "confidence": "reported"
+    },
+    {
+      "type": "premiere",
+      "label": "World premiere",
+      "date": "2026-12-14",
+      "state": "upcoming",
+      "note": "",
+      "confidence": "reported"
+    },
+    {
+      "type": "review_embargo",
+      "label": "Reviews drop",
+      "date": "2026-12-15",
+      "state": "upcoming",
+      "note": "Per an embargo-tracking account",
+      "confidence": "rumour"
+    },
+    {
+      "type": "release",
+      "label": "In theatres",
+      "date": "2026-12-17",
+      "state": "upcoming",
+      "note": "India",
+      "confidence": "reported"
+    },
+    {
+      "type": "release",
+      "label": "In theatres",
+      "date": "2026-12-18",
+      "state": "upcoming",
+      "note": "North America",
+      "confidence": "confirmed"
+    }
+  ],
+  "buzz": {},
+  "sources_used": [
+    "boxofficepro",
+    "boxofficetheory",
+    "businesstoday",
+    "cbfc",
+    "comicbookmovie",
+    "deadline",
+    "empirecity",
+    "insiders",
+    "nrg",
+    "sacnilk",
+    "screenrant",
+    "web_other",
+    "wikipedia"
+  ],
+  "verdict": {
+    "headline": "Forecasts all over the map",
+    "line": "Opening forecasts range $275M to $425M from 5 sources.",
+    "generated_by": "template"
+  }
+}

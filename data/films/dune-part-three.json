@@ -1,0 +1,526 @@
+{
+  "slug": "dune-part-three",
+  "title": "Dune: Part Three",
+  "updated_at": "2026-12-10",
+  "status": {
+    "phase": "pre_release",
+    "label": "Releasing in 8 days",
+    "days_to_release": 8,
+    "day_number": null
+  },
+  "meta": {
+    "directors": {
+      "value": [
+        "Denis Villeneuve"
+      ],
+      "sources": [
+        "wikipedia"
+      ],
+      "label": "confirmed",
+      "as_of": "2026-12-07"
+    },
+    "writers": {
+      "value": [
+        "Denis Villeneuve",
+        "Brian K. Vaughan"
+      ],
+      "sources": [
+        "wikipedia"
+      ],
+      "label": "confirmed",
+      "as_of": "2026-12-07"
+    },
+    "studio": {
+      "value": "Warner Bros. Pictures",
+      "sources": [
+        "wikipedia"
+      ],
+      "label": "confirmed",
+      "as_of": "2026-12-07"
+    },
+    "runtime_min": {
+      "value": 150,
+      "sources": [
+        "ticketing_in"
+      ],
+      "label": "confirmed",
+      "as_of": "2026-12-10",
+      "conflicts": [
+        {
+          "value": 151,
+          "sources": [
+            "ratings_boards"
+          ],
+          "label": "confirmed",
+          "as_of": "2026-11-03"
+        }
+      ]
+    },
+    "languages_india": {
+      "value": [
+        "English",
+        "Hindi"
+      ],
+      "sources": [
+        "studio_official"
+      ],
+      "label": "confirmed",
+      "as_of": "2026-11-23",
+      "conflicts": [
+        {
+          "value": [
+            "English",
+            "Hindi",
+            "Telugu",
+            "Tamil",
+            "Malayalam",
+            "Kannada"
+          ],
+          "sources": [
+            "filmsdiscourse"
+          ],
+          "label": "reported",
+          "as_of": "2026-12-05"
+        }
+      ]
+    }
+  },
+  "release": {
+    "us": {
+      "value": "2026-12-18",
+      "sources": [
+        "wikipedia"
+      ],
+      "label": "confirmed",
+      "as_of": "2026-12-07"
+    },
+    "india": {
+      "value": "2026-12-18",
+      "sources": [
+        "studio_official"
+      ],
+      "label": "confirmed",
+      "as_of": "2026-11-23",
+      "conflicts": [
+        {
+          "value": "2026-12-16",
+          "sources": [
+            "filmsdiscourse"
+          ],
+          "label": "reported",
+          "as_of": "2026-12-05"
+        }
+      ]
+    },
+    "india_previews": {
+      "value": "2026-12-16",
+      "sources": [
+        "studio_official"
+      ],
+      "label": "confirmed",
+      "as_of": "2026-12-03"
+    }
+  },
+  "cast": [
+    {
+      "name": "Timothée Chalamet",
+      "role": "Paul Atreides"
+    },
+    {
+      "name": "Zendaya",
+      "role": "Chani"
+    },
+    {
+      "name": "Jason Momoa",
+      "role": "Hayt / Duncan Idaho"
+    },
+    {
+      "name": "Florence Pugh",
+      "role": "Irulan"
+    },
+    {
+      "name": "Rebecca Ferguson",
+      "role": "Lady Jessica"
+    },
+    {
+      "name": "Anya Taylor-Joy",
+      "role": "Alia Atreides"
+    },
+    {
+      "name": "Robert Pattinson",
+      "role": "Scytale"
+    },
+    {
+      "name": "Javier Bardem",
+      "role": "Stilgar"
+    },
+    {
+      "name": "Josh Brolin",
+      "role": "Gurney Halleck"
+    },
+    {
+      "name": "Charlotte Rampling",
+      "role": "Reverend Mother Mohiam"
+    },
+    {
+      "name": "Isaach de Bankolé",
+      "role": "Farok"
+    },
+    {
+      "name": "Nakoa-Wolf Momoa",
+      "role": "Leto II"
+    }
+  ],
+  "box_office": {
+    "metrics": [
+      {
+        "key": "advance_booking|india|to_date|tracked|gross|excluded",
+        "metric": "advance_booking",
+        "market": "india",
+        "period": "to_date",
+        "role": "tracked",
+        "basis": "gross",
+        "blocked_seats": "excluded",
+        "currency": "INR",
+        "unit": "crore",
+        "points": [
+          {
+            "origin": "filmsdiscourse",
+            "origin_name": "FilmsDiscourse",
+            "publisher": "filmsdiscourse",
+            "low": 5.27,
+            "high": null,
+            "is_floor": false,
+            "as_of": "2026-12-05",
+            "url": "https://filmsdiscourse.com/advance-booking/?f=dune-part-three",
+            "tier": 2,
+            "label": "reported"
+          }
+        ],
+        "spill_value": 5.27,
+        "range": [
+          5.27,
+          5.27
+        ],
+        "spread_pct": 0.0,
+        "as_of": "2026-12-05"
+      },
+      {
+        "key": "advance_booking|india|to_date|tracked|gross|included",
+        "metric": "advance_booking",
+        "market": "india",
+        "period": "to_date",
+        "role": "tracked",
+        "basis": "gross",
+        "blocked_seats": "included",
+        "currency": "INR",
+        "unit": "crore",
+        "points": [
+          {
+            "origin": "filmsdiscourse",
+            "origin_name": "FilmsDiscourse",
+            "publisher": "filmsdiscourse",
+            "low": 6.76,
+            "high": null,
+            "is_floor": false,
+            "as_of": "2026-12-05",
+            "url": "https://filmsdiscourse.com/advance-booking/?f=dune-part-three",
+            "tier": 2,
+            "label": "reported"
+          }
+        ],
+        "spill_value": 6.76,
+        "range": [
+          6.76,
+          6.76
+        ],
+        "spread_pct": 0.0,
+        "as_of": "2026-12-05"
+      },
+      {
+        "key": "advance_booking|india|to_date|tracked|gross|unknown",
+        "metric": "advance_booking",
+        "market": "india",
+        "period": "to_date",
+        "role": "tracked",
+        "basis": "gross",
+        "blocked_seats": "unknown",
+        "currency": "INR",
+        "unit": "crore",
+        "points": [
+          {
+            "origin": "unknown@theweek",
+            "origin_name": "Unnamed, via The Week",
+            "publisher": "theweek",
+            "low": 5,
+            "high": null,
+            "is_floor": false,
+            "as_of": "2026-11-28",
+            "url": "https://www.theweek.in/news/entertainment/2026/11/28/dune-3-india-advance-bookings-surge.html",
+            "tier": 4,
+            "label": "reported"
+          }
+        ],
+        "spill_value": 5,
+        "range": [
+          5,
+          5
+        ],
+        "spread_pct": 0.0,
+        "as_of": "2026-11-28"
+      },
+      {
+        "key": "tickets_sold|india|to_date|tracked|unknown|excluded",
+        "metric": "tickets_sold",
+        "market": "india",
+        "period": "to_date",
+        "role": "tracked",
+        "basis": "unknown",
+        "blocked_seats": "excluded",
+        "currency": "none",
+        "unit": "count",
+        "points": [
+          {
+            "origin": "filmsdiscourse",
+            "origin_name": "FilmsDiscourse",
+            "publisher": "filmsdiscourse",
+            "low": 76901,
+            "high": null,
+            "is_floor": false,
+            "as_of": "2026-12-05",
+            "url": "https://filmsdiscourse.com/advance-booking/?f=dune-part-three",
+            "tier": 2,
+            "label": "reported"
+          }
+        ],
+        "spill_value": 76901,
+        "range": [
+          76901,
+          76901
+        ],
+        "spread_pct": 0.0,
+        "as_of": "2026-12-05"
+      },
+      {
+        "key": "opening_weekend_forecast|north_america|opening_weekend|projection|gross|n/a",
+        "metric": "opening_weekend_forecast",
+        "market": "north_america",
+        "period": "opening_weekend",
+        "role": "projection",
+        "basis": "gross",
+        "blocked_seats": "n/a",
+        "currency": "USD",
+        "unit": "million",
+        "points": [
+          {
+            "origin": "unknown@sacnilk",
+            "origin_name": "Unnamed, via Sacnilk",
+            "publisher": "sacnilk",
+            "low": 85,
+            "high": 115,
+            "is_floor": false,
+            "as_of": "2026-12-10",
+            "url": "https://www.sacnilk.com/news/dune-part-three-opens-to-the-lowest-rotten-tomatoes-score-of-the-trilogy-but-eyes-a-record-box-office-debut-despite-avengers-doomsday-clash",
+            "tier": 3,
+            "label": "reported"
+          },
+          {
+            "origin": "boxofficetheory",
+            "origin_name": "Box Office Theory",
+            "publisher": "web_other",
+            "low": 91,
+            "high": 115,
+            "is_floor": false,
+            "as_of": "2026-11-28",
+            "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/dune-3-set-box-office-124500255.html",
+            "tier": 3,
+            "label": "reported"
+          },
+          {
+            "origin": "boxofficepro",
+            "origin_name": "Boxoffice Pro",
+            "publisher": "web_other",
+            "low": 85,
+            "high": 100,
+            "is_floor": false,
+            "as_of": "2026-11-20",
+            "url": "https://littleschmidtproductions.com/dune-part-three-reviews/",
+            "tier": 3,
+            "label": "reported"
+          },
+          {
+            "origin": "unknown@web_other",
+            "origin_name": "Unnamed, via Other site",
+            "publisher": "web_other",
+            "low": 90,
+            "high": 110,
+            "is_floor": false,
+            "as_of": "2026-12-08",
+            "url": "https://boxofficewatch.com/movies/dune-part-three",
+            "tier": 5,
+            "label": "reported"
+          }
+        ],
+        "spill_value": 100.0,
+        "range": [
+          85,
+          115
+        ],
+        "spread_pct": 30.0,
+        "as_of": "2026-12-10"
+      }
+    ],
+    "claim_gap": null,
+    "daywise": null
+  },
+  "reviews": [
+    {
+      "site": "rotten_tomatoes",
+      "kind": "critics",
+      "score": 73,
+      "count": 49,
+      "as_of": "2026-12-10",
+      "sources": [
+        "rottentomatoes"
+      ],
+      "conflicts": [
+        77
+      ]
+    }
+  ],
+  "feed": [
+    {
+      "label": "reported",
+      "headline": "Reviews land at 73% on Rotten Tomatoes, the weakest score of Villeneuve's trilogy",
+      "category": "reviews",
+      "source": "rottentomatoes",
+      "source_name": "Rotten Tomatoes, via Sacnilk",
+      "url": "https://www.sacnilk.com/news/dune-part-three-opens-to-the-lowest-rotten-tomatoes-score-of-the-trilogy-but-eyes-a-record-box-office-debut-despite-avengers-doomsday-clash",
+      "as_of": "2026-12-10"
+    },
+    {
+      "label": "reported",
+      "headline": "Mixed reviews, but tracking still points to a franchise-record opening",
+      "category": "box_office",
+      "source": "sacnilk",
+      "source_name": "Sacnilk",
+      "url": "https://www.sacnilk.com/news/dune-part-three-opens-to-the-lowest-rotten-tomatoes-score-of-the-trilogy-but-eyes-a-record-box-office-debut-despite-avengers-doomsday-clash",
+      "as_of": "2026-12-10"
+    },
+    {
+      "label": "confirmed",
+      "headline": "Owns every US IMAX screen for three weeks, locking Doomsday out",
+      "category": "release",
+      "source": "wikipedia",
+      "source_name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+      "as_of": "2026-12-07"
+    },
+    {
+      "label": "confirmed",
+      "headline": "Dune and Part Two return to Indian screens from Dec 4 with a Part Three sneak peek",
+      "category": "marketing",
+      "source": "studio_official",
+      "source_name": "Official (studio), via Other site",
+      "url": "https://thefilmy.in/dune-part-three-advance-booking-india-paid-previews/",
+      "as_of": "2026-12-03"
+    },
+    {
+      "label": "reported",
+      "headline": "India advance sales near ₹5 crore, with about 90% coming from IMAX shows",
+      "category": "box_office",
+      "source": "theweek",
+      "source_name": "The Week",
+      "url": "https://www.theweek.in/news/entertainment/2026/11/28/dune-3-india-advance-bookings-surge.html",
+      "as_of": "2026-11-28"
+    },
+    {
+      "label": "confirmed",
+      "headline": "Final cut runs about two and a half hours, the shortest of the trilogy",
+      "category": "production",
+      "source": "ratings_boards",
+      "source_name": "Ratings board, via /Film",
+      "url": "https://www.slashfilm.com/2306919/dune-part-three-runtime/",
+      "as_of": "2026-11-03"
+    }
+  ],
+  "timeline": [
+    {
+      "type": "shoot_start",
+      "label": "Cameras rolled",
+      "date": "2025-07-08",
+      "state": "done",
+      "note": "Budapest",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "shoot_wrap",
+      "label": "Shoot wrapped",
+      "date": "2025-11-11",
+      "state": "done",
+      "note": "Budapest and Abu Dhabi",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "trailer",
+      "label": "Trailer",
+      "date": "2026-03",
+      "state": "done",
+      "note": "First trailer",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "bookings_open",
+      "label": "Bookings open",
+      "date": "2026-11-21",
+      "state": "current",
+      "note": "India, IMAX and premium screens",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "previews",
+      "label": "Previews",
+      "date": "2026-12-14",
+      "state": "upcoming",
+      "note": "US IMAX 70mm insider screenings",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "previews",
+      "label": "Previews",
+      "date": "2026-12-16",
+      "state": "upcoming",
+      "note": "India paid previews",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "release",
+      "label": "In theatres",
+      "date": "2026-12-18",
+      "state": "upcoming",
+      "note": "India & North America",
+      "confidence": "confirmed"
+    }
+  ],
+  "buzz": {},
+  "sources_used": [
+    "boxofficepro",
+    "boxofficetheory",
+    "filmsdiscourse",
+    "ratings_boards",
+    "rottentomatoes",
+    "sacnilk",
+    "slashfilm",
+    "studio_official",
+    "theweek",
+    "ticketing_in",
+    "unknown",
+    "web_other",
+    "wikipedia"
+  ],
+  "verdict": {
+    "headline": "Trackers broadly agree",
+    "line": "Opening forecasts range $85M to $115M from 4 sources.",
+    "generated_by": "template"
+  }
+}
