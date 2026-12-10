@@ -53,6 +53,10 @@ def short(source_id: str) -> str:
     return (s.get("short") or s["name"]) if s else source_id
 
 
+def host(url: str) -> str:
+    return (urlparse(url).hostname or "").lower().removeprefix("www.")
+
+
 def source_for_url(url: str) -> str:
     """Map an article URL to a source id via domain_map; unknown domains fall back to web_other."""
     host = (urlparse(url).hostname or "").lower().removeprefix("www.")

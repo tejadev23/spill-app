@@ -11,11 +11,32 @@ Schedule `all` every 15 minutes (cron, GitHub Actions, or a small server).
 import argparse
 import datetime as dt
 import json
+import os
 import sys
 
-from jsonschema import Draft202012Validator
+from . import registry
 
-from . import merge, registry
+
+def _load_dotenv():
+    """Read .env in the project root so keys work without `source .env`. Real env vars win."""
+    env = registry.ROOT / ".env"
+    if not env.exists():
+        return
+    for line in env.read_text().splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        k, v = line.split("=", 1)
+        k, v = k.strip(), v.strip().strip('"').strip("'")
+        if v and k not in os.environ:
+            os.environ[k] = v
+
+
+_load_dotenv()
+
+from jsonschema import Draft202012Validator  # noqa: E402
+
+from . import merge  # noqa: E402
 from .collectors import ALL as COLLECTORS, doc_id, youtube_stats
 
 DATA = registry.DATA
@@ -37,12 +58,14 @@ def _jsonl_append(path, rows):
                 have.add(line)
 
 
-def collect(slug: str):
+def collect(slug: str, only: str | None = None):
     film = registry.film(slug)
     seen_path = DATA / "state" / "seen.json"
     seen = set(json.loads(seen_path.read_text())) if seen_path.exists() else set()
     new = 0
     for name, fn in COLLECTORS.items():
+        if only and name != only:
+            continue
         try:
             for doc in fn(film):
                 did = doc_id(doc)
@@ -62,20 +85,58 @@ def collect(slug: str):
                 out.write_text(json.dumps({**doc, "id": did, "status": "new"}, ensure_ascii=False, indent=1))
                 new += 1
         except Exception as e:  # one broken source must not stop the run
-            print(f"  ! collector {name} failed: {e}", file=sys.stderr)
+            import re
+            msg = re.sub(r"((?:api_)?key=)[^&\s'\"]+", r"\1***", str(e))[:300]  # never print keys
+            print(f"  ! collector {name} failed: {type(e).__name__}: {msg}", file=sys.stderr)
     seen_path.parent.mkdir(parents=True, exist_ok=True)
     seen_path.write_text(json.dumps(sorted(seen)))
     print(f"[collect] {slug}: {new} new docs")
+    unmapped = {}
+    for p in (DATA / "raw" / slug).glob("*.json"):
+        d = json.loads(p.read_text())
+        if d.get("publisher_source") == "web_other" and d.get("source_domain"):
+            unmapped[d["source_domain"]] = unmapped.get(d["source_domain"], 0) + 1
+    if unmapped:
+        top = sorted(unmapped.items(), key=lambda kv: -kv[1])[:12]
+        print("  unmapped sites (add the good ones to config/sources.json domain_map): " + ", ".join(f"{k} ({v})" for k, v in top))
+
+
+MAX_DOCS = int(os.environ.get("SPILL_MAX_DOCS_PER_RUN", "30"))
+
+
+def _norm_title(t: str) -> str:
+    import re
+    t = re.sub(r"\s+[-|–]\s+[^-|–]+$", "", t or "")      # drop " - Publisher" suffix
+    return " ".join(re.findall(r"[a-z0-9₹$]+", t.lower()))
 
 
 def extract_new(slug: str):
+    """Pick the best new docs (trusted sources first, newest first, one per headline), fetch their
+    full text, and send only those to Claude. Keeps cost predictable: SPILL_MAX_DOCS_PER_RUN per film."""
+    from .collectors import article_text
     from .extract import extract
     raw_dir = DATA / "raw" / slug
-    kept = rejected = 0
+    docs = []
     for p in sorted(raw_dir.glob("*.json")) if raw_dir.exists() else []:
         doc = json.loads(p.read_text())
-        if doc.get("status") != "new":
-            continue
+        if doc.get("status") == "new":
+            docs.append((p, doc))
+    # newest first, then trusted publishers first (stable sorts); one doc per headline
+    docs.sort(key=lambda pd: pd[1].get("published", ""), reverse=True)
+    docs.sort(key=lambda pd: registry.tier(pd[1]["publisher_source"]))
+    seen_titles, picked, dupes = set(), [], []
+    for p, d in docs:
+        key = _norm_title(d.get("title", ""))
+        (dupes if key and key in seen_titles else picked).append((p, d))
+        seen_titles.add(key)
+    chosen, later = picked[:MAX_DOCS], picked[MAX_DOCS:]
+    kept = rejected = 0
+    for p, doc in chosen:
+        if doc.get("needs_fetch") or ("news.google.com" in doc.get("url", "") and len(doc.get("text") or "") < 1500):
+            text, real = article_text(doc["url"], doc.get("text", ""))
+            doc["text"], doc["url"], doc["needs_fetch"] = text, real, False
+            if "news.google.com" not in real and doc["publisher_source"] == "web_other":
+                doc["publisher_source"] = registry.source_for_url(real)
         try:
             ok, bad = extract(doc)
         except Exception as e:
@@ -86,7 +147,11 @@ def extract_new(slug: str):
         kept, rejected = kept + len(ok), rejected + len(bad)
         doc["status"] = "done"
         p.write_text(json.dumps(doc, ensure_ascii=False, indent=1))
-    print(f"[extract] {slug}: {kept} claims kept, {rejected} rejected")
+    for p, doc in dupes:
+        doc["status"] = "duplicate"
+        p.write_text(json.dumps(doc, ensure_ascii=False, indent=1))
+    print(f"[extract] {slug}: {len(chosen)} docs read, {kept} claims kept, {rejected} rejected, "
+          f"{len(dupes)} duplicate headlines skipped, {len(later)} left for the next run")
 
 
 def merge_one(slug: str, llm_verdict: bool = False, today: dt.date | None = None):
@@ -159,6 +224,7 @@ def main(argv=None):
     ap.add_argument("--film", help="film slug (default: all films)")
     ap.add_argument("--llm-verdict", action="store_true", help="let Claude write the verdict line")
     ap.add_argument("--today", help="override today's date (YYYY-MM-DD), for testing")
+    ap.add_argument("--source", choices=sorted(COLLECTORS), help="collect from one source only, e.g. --source tmdb")
     a = ap.parse_args(argv)
     today = dt.date.fromisoformat(a.today) if a.today else None
     slugs = [a.film] if a.film else [f["slug"] for f in registry.films()]
@@ -169,7 +235,7 @@ def main(argv=None):
         slugs_to_merge = slugs if a.step in ("merge", "all") else []
     for s in slugs:
         if a.step in ("collect", "all"):
-            collect(s)
+            collect(s, only=a.source)
         if a.step in ("extract", "all"):
             extract_new(s)
     for s in slugs_to_merge:

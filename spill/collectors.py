@@ -29,17 +29,34 @@ def _date(struct_time) -> str:
         return TODAY
 
 
-def _article_text(url: str, fallback: str) -> str:
-    """Full article text via trafilatura; falls back to the feed summary (Google News links often can't be resolved)."""
+def _decode_google_news(url: str) -> str:
+    """Google News RSS links are encoded redirects; turn them into the publisher's real URL when possible."""
+    if "news.google.com" not in url:
+        return url
     try:
-        import trafilatura
-        html = trafilatura.fetch_url(url)
-        text = trafilatura.extract(html) if html else None
-        if text and len(text) > 400:
-            return text[:12000]
+        import googlenewsdecoder as g
+        fn = getattr(g, "gnewsdecoder", None) or getattr(g, "new_decoderv1")
+        res = fn(url)
+        if res and res.get("status") and res.get("decoded_url"):
+            return res["decoded_url"]
     except Exception:
         pass
-    return fallback
+    return url
+
+
+def article_text(url: str, fallback: str) -> tuple[str, str]:
+    """Full article text via trafilatura (after decoding Google News links). Returns (text, real_url).
+    Falls back to the feed headline + summary when the page can't be fetched."""
+    real = _decode_google_news(url)
+    try:
+        import trafilatura
+        html = trafilatura.fetch_url(real)
+        text = trafilatura.extract(html) if html else None
+        if text and len(text) > 400:
+            return text[:12000], real
+    except Exception:
+        pass
+    return fallback, real
 
 
 def google_news(film: dict, days: int = 3):
@@ -49,14 +66,16 @@ def google_news(film: dict, days: int = 3):
         url = f"https://news.google.com/rss/search?q={quote(term)}+when:{days}d&hl=en-IN&gl=IN&ceid=IN:en"
         feed = feedparser.parse(url, agent=UA["User-Agent"])
         for e in feed.entries:
-            src_href = getattr(getattr(e, "source", None), "href", "") or e.link
+            src = e.get("source") or {}
+            src_href = (src.get("href") if hasattr(src, "get") else "") or e.link
             pub = registry.source_for_url(src_href)
             if pub == "blocked":
                 continue
-            summary = f"{e.title}\n\n{getattr(e, 'summary', '')}"
+            # Full text is fetched later, only for the docs chosen for extraction (see run.extract_new).
             yield {"kind": "text", "publisher_source": pub, "url": e.link, "title": e.title,
+                   "source_domain": registry.host(src_href), "source_name": (src.get("title") if hasattr(src, "get") else ""),
                    "published": _date(getattr(e, "published_parsed", None)),
-                   "text": _article_text(e.link, summary)}
+                   "text": f"{e.title}\n\n{getattr(e, 'summary', '')}", "needs_fetch": True}
 
 
 def trade_rss(film: dict):
@@ -72,7 +91,7 @@ def trade_rss(film: dict):
             if needle in blob:
                 yield {"kind": "text", "publisher_source": s["id"], "url": e.link, "title": e.title,
                        "published": _date(getattr(e, "published_parsed", None)),
-                       "text": _article_text(e.link, f"{e.title}\n\n{getattr(e, 'summary', '')}")}
+                       "text": f"{e.title}\n\n{getattr(e, 'summary', '')}", "needs_fetch": True}
 
 
 def wikipedia(film: dict):

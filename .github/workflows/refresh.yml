@@ -3,6 +3,12 @@ on:
   schedule:
     - cron: "0 * * * *"   # hourly; use "*/15 * * * *" in release week (public repos have unlimited Actions minutes)
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "all = news + Claude + pages; media = TMDB posters/backdrops + pages only (no Claude cost)"
+        type: choice
+        options: [all, media]
+        default: all
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -11,7 +17,17 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
-      - run: python -m spill.run all --llm-verdict
+      - name: Media only (TMDB)
+        if: ${{ github.event.inputs.mode == 'media' }}
+        run: |
+          python -m spill.run collect --source tmdb
+          python -m spill.run merge
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      - name: Full refresh
+        if: ${{ github.event.inputs.mode != 'media' }}
+        run: python -m spill.run all --llm-verdict
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
@@ -20,6 +36,6 @@ jobs:
         run: |
           git config user.name "spill-bot"
           git config user.email "spill-bot@users.noreply.github.com"
-          git add data/
+          git add data/ web/films.js
           git diff --cached --quiet || git commit -m "Refresh film data"
           git push

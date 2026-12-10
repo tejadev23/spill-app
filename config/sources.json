@@ -382,6 +382,309 @@
       ]
     },
     {
+      "id": "koimoi",
+      "name": "Koimoi",
+      "kind": "trade",
+      "markets": [
+        "india"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news",
+        "box_office (re-reported)"
+      ]
+    },
+    {
+      "id": "hindustantimes",
+      "name": "Hindustan Times",
+      "kind": "trade",
+      "markets": [
+        "india"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news",
+        "box_office (re-reported)"
+      ]
+    },
+    {
+      "id": "indiatoday",
+      "name": "India Today",
+      "kind": "trade",
+      "markets": [
+        "india"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news",
+        "box_office (re-reported)"
+      ]
+    },
+    {
+      "id": "indianexpress",
+      "name": "The Indian Express",
+      "kind": "trade",
+      "markets": [
+        "india"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news",
+        "box_office (re-reported)"
+      ]
+    },
+    {
+      "id": "ndtv",
+      "name": "NDTV",
+      "kind": "trade",
+      "markets": [
+        "india"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news",
+        "box_office (re-reported)"
+      ]
+    },
+    {
+      "id": "news18",
+      "name": "News18",
+      "kind": "trade",
+      "markets": [
+        "india"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news",
+        "box_office (re-reported)"
+      ]
+    },
+    {
+      "id": "thehindu",
+      "name": "The Hindu",
+      "kind": "trade",
+      "markets": [
+        "india"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news",
+        "box_office (re-reported)"
+      ]
+    },
+    {
+      "id": "livemint",
+      "name": "Mint",
+      "kind": "trade",
+      "markets": [
+        "india"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news",
+        "box_office (re-reported)"
+      ]
+    },
+    {
+      "id": "economictimes",
+      "name": "The Economic Times",
+      "kind": "trade",
+      "markets": [
+        "india"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news",
+        "box_office (re-reported)"
+      ]
+    },
+    {
+      "id": "moneycontrol",
+      "name": "Moneycontrol",
+      "kind": "trade",
+      "markets": [
+        "india"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news",
+        "box_office (re-reported)"
+      ]
+    },
+    {
+      "id": "filmibeat",
+      "name": "Filmibeat",
+      "kind": "aggregator",
+      "markets": [
+        "india"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news (find original)"
+      ]
+    },
+    {
+      "id": "thewrap",
+      "name": "TheWrap",
+      "kind": "trade",
+      "markets": [
+        "north_america"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news",
+        "box_office (re-reported)"
+      ]
+    },
+    {
+      "id": "indiewire",
+      "name": "IndieWire",
+      "kind": "trade",
+      "markets": [
+        "global"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news",
+        "box_office (re-reported)"
+      ]
+    },
+    {
+      "id": "ew",
+      "name": "Entertainment Weekly",
+      "kind": "trade",
+      "markets": [
+        "global"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news",
+        "box_office (re-reported)"
+      ]
+    },
+    {
+      "id": "collider",
+      "name": "Collider",
+      "kind": "aggregator",
+      "markets": [
+        "global"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news (find original)"
+      ]
+    },
+    {
+      "id": "cbr",
+      "name": "CBR",
+      "kind": "aggregator",
+      "markets": [
+        "global"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news (find original)"
+      ]
+    },
+    {
+      "id": "gamesradar",
+      "name": "GamesRadar+",
+      "kind": "aggregator",
+      "markets": [
+        "global"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news (find original)"
+      ]
+    },
+    {
+      "id": "ign",
+      "name": "IGN",
+      "kind": "aggregator",
+      "markets": [
+        "global"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news (find original)"
+      ]
+    },
+    {
+      "id": "forbes",
+      "name": "Forbes (contributors)",
+      "kind": "aggregator",
+      "markets": [
+        "global"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news (find original)"
+      ]
+    },
+    {
+      "id": "midday",
+      "name": "Mid-day",
+      "kind": "trade",
+      "markets": [
+        "india"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news",
+        "box_office (re-reported)"
+      ]
+    },
+    {
+      "id": "cinemaexpress",
+      "name": "Cinema Express",
+      "kind": "trade",
+      "markets": [
+        "india"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news",
+        "box_office (re-reported)"
+      ]
+    },
+    {
+      "id": "thedirect",
+      "name": "The Direct",
+      "kind": "aggregator",
+      "markets": [
+        "global"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news (find original)"
+      ]
+    },
+    {
+      "id": "fandomwire",
+      "name": "FandomWire",
+      "kind": "aggregator",
+      "markets": [
+        "global"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news (find original)"
+      ]
+    },
+    {
+      "id": "cosmicbook",
+      "name": "Cosmic Book News",
+      "kind": "aggregator",
+      "markets": [
+        "global"
+      ],
+      "access": "google_news",
+      "fills": [
+        "news (find original)"
+      ]
+    },
+    {
       "id": "screenrant",
       "name": "Screen Rant",
       "kind": "aggregator",
@@ -539,7 +842,31 @@
     "wikipedia.org": "wikipedia",
     "themoviedb.org": "tmdb",
     "filmsdiscourse.com": "filmsdiscourse",
-    "imax.com": "imax"
+    "imax.com": "imax",
+    "koimoi.com": "koimoi",
+    "hindustantimes.com": "hindustantimes",
+    "indiatoday.in": "indiatoday",
+    "indianexpress.com": "indianexpress",
+    "ndtv.com": "ndtv",
+    "news18.com": "news18",
+    "thehindu.com": "thehindu",
+    "livemint.com": "livemint",
+    "economictimes.indiatimes.com": "economictimes",
+    "moneycontrol.com": "moneycontrol",
+    "filmibeat.com": "filmibeat",
+    "thewrap.com": "thewrap",
+    "indiewire.com": "indiewire",
+    "ew.com": "ew",
+    "collider.com": "collider",
+    "cbr.com": "cbr",
+    "gamesradar.com": "gamesradar",
+    "ign.com": "ign",
+    "forbes.com": "forbes",
+    "mid-day.com": "midday",
+    "cinemaexpress.com": "cinemaexpress",
+    "thedirect.com": "thedirect",
+    "fandomwire.com": "fandomwire",
+    "cosmicbook.news": "cosmicbook"
   },
   "unknown_domain_policy": "Treat as kind=aggregator (tier 4). Keep the claim only if it names an origin we know; set origin to that source.",
   "blocklist_note": "Add domains here that publish AI-rewritten or made-up numbers. They never count as an origin.",
