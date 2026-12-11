@@ -1,11 +1,11 @@
 {
   "slug": "dune-part-three",
   "title": "Dune: Part Three",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "status": {
     "phase": "pre_release",
-    "label": "Releasing in 8 days",
-    "days_to_release": 8,
+    "label": "Releasing in 7 days",
+    "days_to_release": 7,
     "day_number": null
   },
   "meta": {
@@ -14,10 +14,11 @@
         "Denis Villeneuve"
       ],
       "sources": [
+        "tmdb",
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-07"
+      "as_of": "2026-12-11"
     },
     "writers": {
       "value": [
@@ -39,20 +40,21 @@
       "as_of": "2026-12-07"
     },
     "runtime_min": {
-      "value": 150,
+      "value": 151,
       "sources": [
-        "ticketing_in"
+        "ratings_boards",
+        "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "conflicts": [
         {
-          "value": 151,
+          "value": 150,
           "sources": [
-            "ratings_boards"
+            "ticketing_in"
           ],
           "label": "confirmed",
-          "as_of": "2026-11-03"
+          "as_of": "2026-12-10"
         }
       ]
     },
@@ -83,24 +85,45 @@
           "as_of": "2026-12-05"
         }
       ]
+    },
+    "genres": {
+      "value": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "sources": [
+        "tmdb"
+      ],
+      "label": "confirmed",
+      "as_of": "2026-12-11"
+    },
+    "certificate_india": {
+      "value": "U/A 16+",
+      "sources": [
+        "tmdb"
+      ],
+      "label": "confirmed",
+      "as_of": "2026-12-11"
     }
   },
   "release": {
     "us": {
       "value": "2026-12-18",
       "sources": [
+        "tmdb",
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-07"
+      "as_of": "2026-12-11"
     },
     "india": {
       "value": "2026-12-18",
       "sources": [
-        "studio_official"
+        "studio_official",
+        "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-11-23",
+      "as_of": "2026-12-11",
       "conflicts": [
         {
           "value": "2026-12-16",
@@ -132,15 +155,23 @@
     },
     {
       "name": "Jason Momoa",
-      "role": "Hayt / Duncan Idaho"
+      "role": "Hayt"
     },
     {
       "name": "Florence Pugh",
-      "role": "Irulan"
+      "role": "Princess Irulan"
     },
     {
       "name": "Rebecca Ferguson",
       "role": "Lady Jessica"
+    },
+    {
+      "name": "Isaach de Bankolé",
+      "role": "Farok"
+    },
+    {
+      "name": "Charlotte Rampling",
+      "role": "Reverend Mother Mohiam"
     },
     {
       "name": "Anya Taylor-Joy",
@@ -155,20 +186,12 @@
       "role": "Stilgar"
     },
     {
-      "name": "Josh Brolin",
-      "role": "Gurney Halleck"
-    },
-    {
-      "name": "Charlotte Rampling",
-      "role": "Reverend Mother Mohiam"
-    },
-    {
-      "name": "Isaach de Bankolé",
-      "role": "Farok"
-    },
-    {
       "name": "Nakoa-Wolf Momoa",
       "role": "Leto II"
+    },
+    {
+      "name": "Ida Brooke",
+      "role": "Ghanima"
     }
   ],
   "box_office": {
@@ -514,6 +537,7 @@
     "studio_official",
     "theweek",
     "ticketing_in",
+    "tmdb",
     "unknown",
     "web_other",
     "wikipedia"

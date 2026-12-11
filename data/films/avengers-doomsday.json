@@ -1,24 +1,25 @@
 {
   "slug": "avengers-doomsday",
   "title": "Avengers: Doomsday",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "status": {
     "phase": "pre_release",
-    "label": "Releasing in 7 days",
-    "days_to_release": 7,
+    "label": "Releasing in 6 days",
+    "days_to_release": 6,
     "day_number": null
   },
   "meta": {
     "directors": {
       "value": [
-        "Anthony Russo",
-        "Joe Russo"
+        "Joe Russo",
+        "Anthony Russo"
       ],
       "sources": [
+        "tmdb",
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-07"
+      "as_of": "2026-12-11"
     },
     "writers": {
       "value": [
@@ -42,13 +43,21 @@
       "as_of": "2026-12-07"
     },
     "runtime_min": {
-      "value": 165,
+      "value": 152,
       "sources": [
-        "wikipedia"
+        "tmdb"
       ],
-      "label": "reported",
-      "as_of": "2026-12-07",
+      "label": "confirmed",
+      "as_of": "2026-12-11",
       "conflicts": [
+        {
+          "value": 165,
+          "sources": [
+            "wikipedia"
+          ],
+          "label": "reported",
+          "as_of": "2026-12-07"
+        },
         {
           "value": 170,
           "sources": [
@@ -62,34 +71,49 @@
     "certificate_india": {
       "value": "U/A 13+",
       "sources": [
-        "cbfc"
+        "cbfc",
+        "tmdb"
       ],
-      "label": "reported",
-      "as_of": "2026-12-08"
+      "label": "confirmed",
+      "as_of": "2026-12-11"
+    },
+    "genres": {
+      "value": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "sources": [
+        "tmdb"
+      ],
+      "label": "confirmed",
+      "as_of": "2026-12-11"
     }
   },
   "release": {
     "us": {
       "value": "2026-12-18",
       "sources": [
+        "tmdb",
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-07"
+      "as_of": "2026-12-11"
     },
     "india": {
       "value": "2026-12-17",
       "sources": [
-        "businesstoday"
+        "businesstoday",
+        "tmdb"
       ],
-      "label": "reported",
-      "as_of": "2026-12-10"
+      "label": "confirmed",
+      "as_of": "2026-12-11"
     }
   },
   "cast": [
     {
       "name": "Robert Downey Jr.",
-      "role": "Doctor Doom"
+      "role": "Victor von Doom  / Doctor Doom"
     },
     {
       "name": "Chris Evans",
@@ -101,15 +125,15 @@
     },
     {
       "name": "Pedro Pascal",
-      "role": "Reed Richards"
+      "role": "Reed Richards / Mister Fantastic"
     },
     {
       "name": "Paul Rudd",
-      "role": "Ant-Man"
+      "role": "Scott Lang / Ant-Man"
     },
     {
       "name": "Anthony Mackie",
-      "role": "Captain America"
+      "role": "Sam Wilson / Captain America"
     },
     {
       "name": "Florence Pugh",
@@ -117,15 +141,15 @@
     },
     {
       "name": "Vanessa Kirby",
-      "role": "Invisible Woman"
+      "role": "Sue Storm / Invisible Woman"
     },
     {
       "name": "Ebon Moss-Bachrach",
-      "role": "The Thing"
+      "role": "Ben Grimm / The Thing"
     },
     {
       "name": "Wyatt Russell",
-      "role": "U.S. Agent"
+      "role": "John Walker"
     },
     {
       "name": "Channing Tatum",
@@ -133,7 +157,7 @@
     },
     {
       "name": "Simu Liu",
-      "role": "Shang-Chi"
+      "role": "Shaun / Shang-Chi"
     }
   ],
   "box_office": {
@@ -486,7 +510,7 @@
       "date": "2026-12-17",
       "state": "upcoming",
       "note": "India",
-      "confidence": "reported"
+      "confidence": "confirmed"
     },
     {
       "type": "release",
@@ -510,6 +534,7 @@
     "nrg",
     "sacnilk",
     "screenrant",
+    "tmdb",
     "web_other",
     "wikipedia"
   ],
