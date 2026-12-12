@@ -1,11 +1,11 @@
 {
   "slug": "dune-part-three",
   "title": "Dune: Part Three",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "status": {
     "phase": "pre_release",
-    "label": "Releasing in 7 days",
-    "days_to_release": 7,
+    "label": "Releasing in 6 days",
+    "days_to_release": 6,
     "day_number": null
   },
   "meta": {
@@ -18,7 +18,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-11"
+      "as_of": "2026-12-12"
     },
     "writers": {
       "value": [
@@ -46,7 +46,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-12",
       "conflicts": [
         {
           "value": 150,
@@ -95,7 +95,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-11"
+      "as_of": "2026-12-12"
     },
     "certificate_india": {
       "value": "U/A 16+",
@@ -103,7 +103,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-11"
+      "as_of": "2026-12-12"
     }
   },
   "release": {
@@ -114,7 +114,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-11"
+      "as_of": "2026-12-12"
     },
     "india": {
       "value": "2026-12-18",
@@ -123,7 +123,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-12",
       "conflicts": [
         {
           "value": "2026-12-16",
@@ -549,7 +549,7 @@
   },
   "media": {
     "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-    "poster": "https://image.tmdb.org/t/p/w500/f1VpJjOuOhN6pHLL3axX58zFSFB.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
     "credit": "TMDB (themoviedb.org). Used under TMDB's terms; studio artwork belongs to its owners."
   }
 }
