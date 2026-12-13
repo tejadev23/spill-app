@@ -1,11 +1,11 @@
 {
   "slug": "dune-part-three",
   "title": "Dune: Part Three",
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "status": {
     "phase": "pre_release",
-    "label": "Releasing in 6 days",
-    "days_to_release": 6,
+    "label": "Releasing in 5 days",
+    "days_to_release": 5,
     "day_number": null
   },
   "meta": {
@@ -18,7 +18,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-12"
+      "as_of": "2026-12-13"
     },
     "writers": {
       "value": [
@@ -46,7 +46,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-13",
       "conflicts": [
         {
           "value": 150,
@@ -95,7 +95,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-12"
+      "as_of": "2026-12-13"
     },
     "certificate_india": {
       "value": "U/A 16+",
@@ -103,18 +103,28 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-12"
+      "as_of": "2026-12-13"
     }
   },
   "release": {
     "us": {
-      "value": "2026-12-18",
+      "value": "2026-12-15",
       "sources": [
-        "tmdb",
-        "wikipedia"
+        "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-12"
+      "as_of": "2026-12-13",
+      "conflicts": [
+        {
+          "value": "2026-12-18",
+          "sources": [
+            "tmdb",
+            "wikipedia"
+          ],
+          "label": "confirmed",
+          "as_of": "2026-12-12"
+        }
+      ]
     },
     "india": {
       "value": "2026-12-18",
@@ -123,7 +133,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-13",
       "conflicts": [
         {
           "value": "2026-12-16",
@@ -509,6 +519,14 @@
       "confidence": "confirmed"
     },
     {
+      "type": "release",
+      "label": "In theatres",
+      "date": "2026-12-15",
+      "state": "upcoming",
+      "note": "North America",
+      "confidence": "confirmed"
+    },
+    {
       "type": "previews",
       "label": "Previews",
       "date": "2026-12-16",
@@ -521,7 +539,7 @@
       "label": "In theatres",
       "date": "2026-12-18",
       "state": "upcoming",
-      "note": "India & North America",
+      "note": "India",
       "confidence": "confirmed"
     }
   ],
