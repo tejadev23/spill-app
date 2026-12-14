@@ -1,11 +1,11 @@
 {
   "slug": "dune-part-three",
   "title": "Dune: Part Three",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "status": {
     "phase": "pre_release",
-    "label": "Releasing in 5 days",
-    "days_to_release": 5,
+    "label": "Releasing in 4 days",
+    "days_to_release": 4,
     "day_number": null
   },
   "meta": {
@@ -18,7 +18,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-13"
+      "as_of": "2026-12-14"
     },
     "writers": {
       "value": [
@@ -46,7 +46,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "conflicts": [
         {
           "value": 150,
@@ -95,7 +95,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-13"
+      "as_of": "2026-12-14"
     },
     "certificate_india": {
       "value": "U/A 16+",
@@ -103,7 +103,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-13"
+      "as_of": "2026-12-14"
     }
   },
   "release": {
@@ -113,7 +113,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "conflicts": [
         {
           "value": "2026-12-18",
@@ -133,7 +133,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "conflicts": [
         {
           "value": "2026-12-16",
@@ -506,7 +506,7 @@
       "type": "bookings_open",
       "label": "Bookings open",
       "date": "2026-11-21",
-      "state": "current",
+      "state": "done",
       "note": "India, IMAX and premium screens",
       "confidence": "confirmed"
     },
@@ -514,7 +514,7 @@
       "type": "previews",
       "label": "Previews",
       "date": "2026-12-14",
-      "state": "upcoming",
+      "state": "current",
       "note": "US IMAX 70mm insider screenings",
       "confidence": "confirmed"
     },
