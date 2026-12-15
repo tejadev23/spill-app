@@ -1,11 +1,11 @@
 {
   "slug": "dune-part-three",
   "title": "Dune: Part Three",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "status": {
     "phase": "pre_release",
-    "label": "Releasing in 4 days",
-    "days_to_release": 4,
+    "label": "Releasing in 3 days",
+    "days_to_release": 3,
     "day_number": null
   },
   "meta": {
@@ -18,7 +18,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-14"
+      "as_of": "2026-12-15"
     },
     "writers": {
       "value": [
@@ -46,7 +46,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "conflicts": [
         {
           "value": 150,
@@ -95,7 +95,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-14"
+      "as_of": "2026-12-15"
     },
     "certificate_india": {
       "value": "U/A 16+",
@@ -103,26 +103,26 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-14"
+      "as_of": "2026-12-15"
     }
   },
   "release": {
     "us": {
-      "value": "2026-12-15",
+      "value": "2026-12-18",
       "sources": [
-        "tmdb"
+        "tmdb",
+        "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "conflicts": [
         {
-          "value": "2026-12-18",
+          "value": "2026-12-15",
           "sources": [
-            "tmdb",
-            "wikipedia"
+            "tmdb"
           ],
           "label": "confirmed",
-          "as_of": "2026-12-12"
+          "as_of": "2026-12-14"
         }
       ]
     },
@@ -133,7 +133,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "conflicts": [
         {
           "value": "2026-12-16",
@@ -519,14 +519,6 @@
       "confidence": "confirmed"
     },
     {
-      "type": "release",
-      "label": "In theatres",
-      "date": "2026-12-15",
-      "state": "upcoming",
-      "note": "North America",
-      "confidence": "confirmed"
-    },
-    {
       "type": "previews",
       "label": "Previews",
       "date": "2026-12-16",
@@ -539,7 +531,7 @@
       "label": "In theatres",
       "date": "2026-12-18",
       "state": "upcoming",
-      "note": "India",
+      "note": "India & North America",
       "confidence": "confirmed"
     }
   ],
@@ -567,7 +559,7 @@
   },
   "media": {
     "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-    "poster": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
     "credit": "TMDB (themoviedb.org). Used under TMDB's terms; studio artwork belongs to its owners."
   }
 }
