@@ -1,11 +1,11 @@
 {
   "slug": "avengers-doomsday",
   "title": "Avengers: Doomsday",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "status": {
     "phase": "pre_release",
-    "label": "Releasing in 2 days",
-    "days_to_release": 2,
+    "label": "Releasing in 1 day",
+    "days_to_release": 1,
     "day_number": null
   },
   "meta": {
@@ -19,7 +19,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     },
     "writers": {
       "value": [
@@ -48,7 +48,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "conflicts": [
         {
           "value": 165,
@@ -75,7 +75,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     },
     "genres": {
       "value": [
@@ -87,7 +87,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     }
   },
   "release": {
@@ -98,7 +98,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     },
     "india": {
       "value": "2026-12-17",
@@ -107,7 +107,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     }
   },
   "cast": [
@@ -545,7 +545,7 @@
   },
   "media": {
     "backdrop": "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-    "poster": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
     "credit": "TMDB (themoviedb.org). Used under TMDB's terms; studio artwork belongs to its owners."
   }
 }

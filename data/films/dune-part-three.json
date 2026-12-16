@@ -1,11 +1,11 @@
 {
   "slug": "dune-part-three",
   "title": "Dune: Part Three",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "status": {
     "phase": "pre_release",
-    "label": "Releasing in 3 days",
-    "days_to_release": 3,
+    "label": "Releasing in 2 days",
+    "days_to_release": 2,
     "day_number": null
   },
   "meta": {
@@ -18,7 +18,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     },
     "writers": {
       "value": [
@@ -46,7 +46,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "conflicts": [
         {
           "value": 150,
@@ -95,7 +95,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     },
     "certificate_india": {
       "value": "U/A 16+",
@@ -103,7 +103,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     }
   },
   "release": {
@@ -114,7 +114,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "conflicts": [
         {
           "value": "2026-12-15",
@@ -133,7 +133,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "conflicts": [
         {
           "value": "2026-12-16",
@@ -514,7 +514,7 @@
       "type": "previews",
       "label": "Previews",
       "date": "2026-12-14",
-      "state": "current",
+      "state": "done",
       "note": "US IMAX 70mm insider screenings",
       "confidence": "confirmed"
     },
@@ -522,7 +522,7 @@
       "type": "previews",
       "label": "Previews",
       "date": "2026-12-16",
-      "state": "upcoming",
+      "state": "current",
       "note": "India paid previews",
       "confidence": "confirmed"
     },
@@ -559,7 +559,7 @@
   },
   "media": {
     "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-    "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
     "credit": "TMDB (themoviedb.org). Used under TMDB's terms; studio artwork belongs to its owners."
   }
 }
