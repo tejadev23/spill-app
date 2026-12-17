@@ -1,11 +1,11 @@
 {
   "slug": "dune-part-three",
   "title": "Dune: Part Three",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "status": {
     "phase": "pre_release",
-    "label": "Releasing in 2 days",
-    "days_to_release": 2,
+    "label": "Releasing in 1 day",
+    "days_to_release": 1,
     "day_number": null
   },
   "meta": {
@@ -18,7 +18,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-16"
+      "as_of": "2026-12-17"
     },
     "writers": {
       "value": [
@@ -46,7 +46,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "conflicts": [
         {
           "value": 150,
@@ -95,7 +95,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-16"
+      "as_of": "2026-12-17"
     },
     "certificate_india": {
       "value": "U/A 16+",
@@ -103,7 +103,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-16"
+      "as_of": "2026-12-17"
     }
   },
   "release": {
@@ -114,7 +114,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "conflicts": [
         {
           "value": "2026-12-15",
@@ -133,7 +133,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "conflicts": [
         {
           "value": "2026-12-16",
