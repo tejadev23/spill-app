@@ -1,12 +1,12 @@
 {
   "slug": "dune-part-three",
   "title": "Dune: Part Three",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "status": {
     "phase": "in_theatres",
-    "label": "In theatres · Day 2",
+    "label": "In theatres · Day 3",
     "days_to_release": null,
-    "day_number": 2
+    "day_number": 3
   },
   "meta": {
     "directors": {
@@ -18,7 +18,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-19"
+      "as_of": "2026-12-20"
     },
     "writers": {
       "value": [
@@ -46,7 +46,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "conflicts": [
         {
           "value": 150,
@@ -95,7 +95,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-19"
+      "as_of": "2026-12-20"
     },
     "certificate_india": {
       "value": "U/A 16+",
@@ -103,7 +103,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-19"
+      "as_of": "2026-12-20"
     }
   },
   "release": {
@@ -114,7 +114,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "conflicts": [
         {
           "value": "2026-12-15",
@@ -133,7 +133,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "conflicts": [
         {
           "value": "2026-12-16",
@@ -165,7 +165,7 @@
     },
     {
       "name": "Jason Momoa",
-      "role": "Hayt"
+      "role": "Hayt / Duncan Idaho"
     },
     {
       "name": "Florence Pugh",
