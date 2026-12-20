@@ -95,7 +95,20 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-20"
+      "as_of": "2026-12-20",
+      "conflicts": [
+        {
+          "value": [
+            "Science Fiction",
+            "Drama"
+          ],
+          "sources": [
+            "tmdb"
+          ],
+          "label": "confirmed",
+          "as_of": "2026-12-20"
+        }
+      ]
     },
     "certificate_india": {
       "value": "U/A 16+",
