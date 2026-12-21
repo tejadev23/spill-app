@@ -1,12 +1,12 @@
 {
   "slug": "avengers-doomsday",
   "title": "Avengers: Doomsday",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "status": {
     "phase": "in_theatres",
-    "label": "In theatres · Day 4",
+    "label": "In theatres · Day 5",
     "days_to_release": null,
-    "day_number": 4
+    "day_number": 5
   },
   "meta": {
     "directors": {
@@ -19,7 +19,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-20"
+      "as_of": "2026-12-21"
     },
     "writers": {
       "value": [
@@ -48,7 +48,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-20",
+      "as_of": "2026-12-21",
       "conflicts": [
         {
           "value": 165,
@@ -75,7 +75,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-20"
+      "as_of": "2026-12-21"
     },
     "genres": {
       "value": [
@@ -87,7 +87,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-20"
+      "as_of": "2026-12-21"
     }
   },
   "release": {
@@ -98,7 +98,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-20"
+      "as_of": "2026-12-21"
     },
     "india": {
       "value": "2026-12-17",
@@ -107,13 +107,13 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-20"
+      "as_of": "2026-12-21"
     }
   },
   "cast": [
     {
       "name": "Robert Downey Jr.",
-      "role": "Victor von Doom  / Doctor Doom"
+      "role": "Victor von Doom"
     },
     {
       "name": "Chris Evans",
@@ -125,7 +125,7 @@
     },
     {
       "name": "Pedro Pascal",
-      "role": "Reed Richards / Mister Fantastic"
+      "role": "Reed Richards / Mr. Fantastic"
     },
     {
       "name": "Paul Rudd",
@@ -153,11 +153,11 @@
     },
     {
       "name": "Channing Tatum",
-      "role": "Gambit"
+      "role": "Remy LaBeau / Gambit"
     },
     {
       "name": "Simu Liu",
-      "role": "Shaun / Shang-Chi"
+      "role": "Shang-Chi"
     }
   ],
   "box_office": {
