@@ -1,12 +1,12 @@
 {
   "slug": "avengers-doomsday",
   "title": "Avengers: Doomsday",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "status": {
     "phase": "in_theatres",
-    "label": "In theatres · Day 6",
+    "label": "In theatres · Day 7",
     "days_to_release": null,
-    "day_number": 6
+    "day_number": 7
   },
   "meta": {
     "directors": {
@@ -19,7 +19,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     },
     "writers": {
       "value": [
@@ -48,7 +48,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "conflicts": [
         {
           "value": 165,
@@ -75,7 +75,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     },
     "genres": {
       "value": [
@@ -87,7 +87,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     }
   },
   "release": {
@@ -98,7 +98,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     },
     "india": {
       "value": "2026-12-17",
@@ -107,7 +107,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     }
   },
   "cast": [
