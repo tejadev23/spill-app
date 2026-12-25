@@ -1,12 +1,12 @@
 {
   "slug": "avengers-doomsday",
   "title": "Avengers: Doomsday",
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "status": {
     "phase": "in_theatres",
-    "label": "In theatres · Day 8",
+    "label": "In theatres · Day 9",
     "days_to_release": null,
-    "day_number": 8
+    "day_number": 9
   },
   "meta": {
     "directors": {
@@ -19,7 +19,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-25"
     },
     "writers": {
       "value": [
@@ -48,7 +48,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "conflicts": [
         {
           "value": 165,
@@ -75,7 +75,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-25"
     },
     "genres": {
       "value": [
@@ -87,7 +87,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-25"
     }
   },
   "release": {
@@ -98,7 +98,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-25"
     },
     "india": {
       "value": "2026-12-17",
@@ -107,7 +107,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-25"
     }
   },
   "cast": [
@@ -545,7 +545,7 @@
   },
   "media": {
     "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-    "poster": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
     "credit": "TMDB (themoviedb.org). Used under TMDB's terms; studio artwork belongs to its owners."
   }
 }
