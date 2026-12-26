@@ -1,12 +1,12 @@
 {
   "slug": "dune-part-three",
   "title": "Dune: Part Three",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "status": {
     "phase": "in_theatres",
-    "label": "In theatres · Day 8",
+    "label": "In theatres · Day 9",
     "days_to_release": null,
-    "day_number": 8
+    "day_number": 9
   },
   "meta": {
     "directors": {
@@ -18,7 +18,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-25"
+      "as_of": "2026-12-26"
     },
     "writers": {
       "value": [
@@ -46,7 +46,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "conflicts": [
         {
           "value": 150,
@@ -96,7 +96,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "conflicts": [
         {
           "value": [
@@ -128,7 +128,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-25"
+      "as_of": "2026-12-26"
     }
   },
   "release": {
@@ -139,7 +139,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "conflicts": [
         {
           "value": "2026-12-15",
@@ -158,7 +158,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "conflicts": [
         {
           "value": "2026-12-16",
