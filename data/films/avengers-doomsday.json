@@ -1,12 +1,12 @@
 {
   "slug": "avengers-doomsday",
   "title": "Avengers: Doomsday",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "status": {
     "phase": "in_theatres",
-    "label": "In theatres · Day 11",
+    "label": "In theatres · Day 12",
     "days_to_release": null,
-    "day_number": 11
+    "day_number": 12
   },
   "meta": {
     "directors": {
@@ -19,7 +19,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-27"
+      "as_of": "2026-12-28"
     },
     "writers": {
       "value": [
@@ -48,7 +48,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-27",
+      "as_of": "2026-12-28",
       "conflicts": [
         {
           "value": 165,
@@ -75,7 +75,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-27"
+      "as_of": "2026-12-28"
     },
     "genres": {
       "value": [
@@ -87,7 +87,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-27"
+      "as_of": "2026-12-28"
     }
   },
   "release": {
@@ -98,7 +98,7 @@
         "wikipedia"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-27"
+      "as_of": "2026-12-28"
     },
     "india": {
       "value": "2026-12-17",
@@ -107,7 +107,7 @@
         "tmdb"
       ],
       "label": "confirmed",
-      "as_of": "2026-12-27"
+      "as_of": "2026-12-28"
     }
   },
   "cast": [
@@ -148,16 +148,16 @@
       "role": "Ben Grimm / The Thing"
     },
     {
-      "name": "Wyatt Russell",
-      "role": "John Walker"
-    },
-    {
       "name": "Channing Tatum",
       "role": "Remy LaBeau / Gambit"
     },
     {
       "name": "Simu Liu",
       "role": "Shang-Chi"
+    },
+    {
+      "name": "James Marsden",
+      "role": "Scott Summers / Cyclops"
     }
   ],
   "box_office": {
